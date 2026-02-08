@@ -6,7 +6,9 @@
 
 services:
   sliver-ui:
-    build: .
+    build:
+      context: .
+      network: host
     image: sliver-ui:latest
     container_name: sliver-ui
     network_mode: host

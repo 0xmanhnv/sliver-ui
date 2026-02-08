@@ -1,5 +1,5 @@
 # Production Dockerfile for SliverUI Backend
-FROM python:3.13-slim
+FROM python:3.13-slim-bookworm
 
 WORKDIR /app
 

@@ -28,7 +28,7 @@ RUN npm run build
 # ---------------------------------------------------------------------------
 # Stage 2: Install Python dependencies
 # ---------------------------------------------------------------------------
-FROM python:3.14-slim AS backend-builder
+FROM python:3.13-slim-bookworm AS backend-builder
 
 WORKDIR /build
 
@@ -52,7 +52,7 @@ RUN pip install --no-cache-dir -r requirements.txt
 # ---------------------------------------------------------------------------
 # Stage 3: Final production image
 # ---------------------------------------------------------------------------
-FROM python:3.14-slim
+FROM python:3.13-slim-bookworm
 
 WORKDIR /app
 
