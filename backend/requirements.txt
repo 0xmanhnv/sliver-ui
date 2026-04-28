@@ -8,7 +8,7 @@
 # Web Framework
 fastapi>=0.109.0,<1.0
 uvicorn[standard]>=0.27.0,<1.0
-gunicorn>=21.2.0,<23
+gunicorn>=25.3.0,<26
 
 # Sliver Client
 sliver-py>=0.0.19
